@@ -3,10 +3,17 @@
 skinparam classAttributeIconSize 0
 package model {
 class TimeInterval {
+  +end
+  +id
+  +resident
+  +space
+  +start
 }
 class ResultKind {
 }
 class OperationResult {
+  +kind
+  +message
 }
 class BookingState {
 }
@@ -17,15 +24,20 @@ class TariffPlan {
   +tariff()
 }
 class CoworkingMember {
+  +id
+  +name
   +role()
 }
 class Resident {
+  +_current_tariff
+  +_next_tariff
   +role()
   +tariff()
   +book(booking, value_or_space, start, end)
   +change_tariff(next_tariff)
 }
 class SpaceManager {
+  +layout
   +role()
   +tariff()
   +manage_layout(layout)
@@ -45,6 +57,10 @@ class TimeIntervalStorage {
   +delete(interval_id)
 }
 class Booking {
+  +id
+  +intervals
+  +state
+  +storage
   +read()
   +create(value)
   +update(interval_id, value)
@@ -57,6 +73,8 @@ class Booking {
 }
 package controller {
 class CoworkingController {
+  +model
+  +view
   +read()
   +create(value)
   +update(interval_id, value)
@@ -65,6 +83,8 @@ class CoworkingController {
 }
 package view {
 class WebResponse {
+  +body
+  +status
 }
 class CoworkingWebView {
   +read(items)
@@ -75,6 +95,7 @@ class CoworkingWebView {
 }
 package infrastructure {
 class SqliteTimeIntervalStorage {
+  +database
   +find_all()
   +save(value)
   +update(value)

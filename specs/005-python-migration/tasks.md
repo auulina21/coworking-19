@@ -20,3 +20,6 @@
 Dependencies: T001/T002 → T003/T004 → US1 → US2 → Polish.
 Parallel: T003 та T004 у різних файлах; тести і джерела діаграм можна готувати окремо.
 MVP: US1 CRUD із валідацією; остаточна здача потребує всіх фаз.
+
+## Phase 6: Convergence
+- [x] T013 Доповнити поля класів у docs/class.mmd і class.puml та повторно згенерувати class.png відповідно до FR-008 (partial).
