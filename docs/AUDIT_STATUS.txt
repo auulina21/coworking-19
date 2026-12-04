@@ -1,7 +1,8 @@
-Аудит 2026-12-04
-Виправлено: ізоляцію домену, клас-вигляд, SQLite time_intervals і ORDER BY start,id,
-POST 201, GET items, помилки JSON, незмінність статичних файлів, помилку стану при відмові доступу.
-Реальні тести: test.log. Раніше три тести не доводили повноту.
-Залишилися: повний підтверджений цикл Spec Kit; браузерні знімки CRUD;
-скриншот /speckit-converge; публікація гілки зі збереженням походження від mvc;
-перевірка посилання PlantUML. Наявність текстових файлів не підміняє ці кроки.
+Фінальна редакція 2026-12-04.
+Нова гілка individual створена від mvc; усі 27 файлів Java збережені за Git-вмістом.
+Автоматизовані тести: docs/evidence/tests.log, 39 passed.
+Браузерний CRUD, відмова і реальний restart: docs/screenshots/01–06.
+Специфікація, уточнення, план, checklist, tasks і реалізація виконані за навичками Spec Kit.
+Діаграма перевірена на PlantUML; URL у docs/component-url.txt.
+Фінальна оцінка збіжності: docs/evidence/converge.md.
+Публічна гілка: https://github.com/auulina21/coworking-19/tree/individual
