@@ -1,0 +1,16 @@
+{
+  "docs/class-print.puml": "ecc98dc2ae11b0e17d5d2d2977d37140e2aa5e3e74f60ffd0dd8fb7bc0d70ce2",
+  "docs/class.mmd": "96e23d0ceeddf92fa597fdc36068b0da14667f7c3d40b2e704f80e29c635a9b5",
+  "docs/crc.xlsx": "7751df5499f6aa38555aaf499a684fe1b4ab3f9ed8e202eede3f320bbcef6c85",
+  "docs/sequence-print.puml": "d92c2f83af26a66642f9c64f07de898bb761094e175b2e2344d5d6c21b93ca38",
+  "docs/sequence.mmd": "9b5f404b4574440fb1c82d0c1573d5b438bbcc6eab2221dec3a3f6d2afc4ace8",
+  "docs/state-print.puml": "938f7a57f97637b043ac183060942f6575e32d435d2a18a48cf6462a1e271911",
+  "docs/state.mmd": "a1ad6927f4536945b628059d77a57de32c0149835eede087cd2f87ffb1887462",
+  "docs/usecase.puml": "a4f272ef37d9ff69a2694a416802338ab7c446f1039541bc0be0ab2a67ea158e",
+  "specs/001-domain-analysis/plan.md": "566084700c75fcc3d44e8efe3d126c2005732624b7a0b202fb80dc83f7b8b79a",
+  "specs/001-domain-analysis/spec.md": "d0acc3dbc1eb1cbb9d8f6dd1029140694ef4b5894770bc5a72414c6ba717b473",
+  "specs/001-domain-analysis/tasks.md": "7084a8eeb7a4253a001b166d55b1cc943330e5cb6a7324be5d262cbc32f92e0e",
+  "docs/report_views/class-booking.puml": "29918bedff6858de64f9cfa56a5fd70997b5e2af79458a34eca5a5bc4eaa4920",
+  "docs/report_views/class-roles.puml": "2bb4d0c229893aa21958769d1dd7c890b5b081d17ab4d326e49233091e35edc7",
+  "docs/report_views/sequence-pages.puml": "8643115eac6a93dd323d8cf6aedcc57dc096701a614102030545681c99556abd"
+}

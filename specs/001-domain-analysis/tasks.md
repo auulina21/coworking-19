@@ -36,6 +36,6 @@
 
 ## Phase 5: Convergence
 
-- [ ] T021 CRITICAL. У docs/sequence.mmd і docs/sequence-print.puml покажіть окремі українські відповіді add(interval) для невалідної дати, порушення точності до хвилини, start >= end, перетину інтервалів для одного місця та спроби зміни у CONFIRMED або CANCELLED. Покажіть збереження колекції після кожної відмови per Конституція I, FR-002–FR-004, US1, SC-002, T007, T009 (contradicts)
-- [ ] T022 CRITICAL. У docs/state.mmd і docs/state-print.puml сформулюйте українською умову confirm для переходу DRAFT → CONFIRMED зі збереженням програмних ідентифікаторів і перевірок на наявність інтервалу та впровадженого AccessControl per Конституція III, FR-004, T004 (contradicts)
-- [ ] T023 Зафіксуйте в review-evidence/artifact_readback.json фактичний результат прямої візуальної перевірки актуальних docs/class.mmd, docs/sequence.mmd і docs/state.mmd, прив’язавши результат до версій перевірених джерел per T006, T014 (partial)
+- [x] T021 CRITICAL. У docs/sequence.mmd і docs/sequence-print.puml покажіть окремі українські відповіді add(interval) для невалідної дати, порушення точності до хвилини, start >= end, перетину інтервалів для одного місця та спроби зміни у CONFIRMED або CANCELLED. Покажіть збереження колекції після кожної відмови per Конституція I, FR-002–FR-004, US1, SC-002, T007, T009 (contradicts)
+- [x] T022 CRITICAL. У docs/state.mmd і docs/state-print.puml сформулюйте українською умову confirm для переходу DRAFT → CONFIRMED зі збереженням програмних ідентифікаторів і перевірок на наявність інтервалу та впровадженого AccessControl per Конституція III, FR-004, T004 (contradicts)
+- [x] T023 Зафіксуйте в review-evidence/artifact_readback.json фактичний результат прямої візуальної перевірки актуальних docs/class.mmd, docs/sequence.mmd і docs/state.mmd, прив’язавши результат до версій перевірених джерел per T006, T014 (partial)
