@@ -23,3 +23,7 @@ GET /api/coworking →200 items; POST /api/coworking →201; PUT /api/coworking/
 Швидкий запуск на цьому ПК: `powershell -NoProfile -File .\run.ps1`. Для окремого розпакування потрібні JDK21+ і Maven (для 3–4).
 
 Уточнення перевірки 21.11.2026: сервіс AccessControl впроваджується через setter відповідно до конституції; у Maven-етапах setter має @Inject, модуль Guice зв’язує AccessControl з ConsoleAccessControl.
+
+## Комплект для перевірки, 04.12.2026
+Гілка етапу: https://github.com/auulina21/coworking-19/tree/reviewed-practice-4
+Оновлені звіт і вихідні файли подаються до Moodle. Перевірки та хеші: submission-evidence/.
