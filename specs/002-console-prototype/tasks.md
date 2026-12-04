@@ -29,5 +29,5 @@
 
 ## Phase 4: Convergence
 
-- [ ] T017 CRITICAL Узгодити лінії життя, виклики й відповіді в docs/sequence.mmd та docs/sequence-print.puml із src/ua/coworking/Main.java і моделлю. Показати делегування Resident.book() до Booking.add(), виклик SpaceManager.manageLayout() з точки входу та повернення результату Accountant.invoice() у точку входу для виведення per Constitution IV, T006, US1–US3 (contradicts)
-- [ ] T018 CRITICAL Доповнити демонстрацію в src/ua/coworking/Main.java перевіркою переходу DRAFT → CANCELLED і відмови Accountant.invoice() після скасування. Зберегти обмеження одного Booking на процес, за потреби використавши окремий запуск демонстрації, та зафіксувати фактичні результати в review-evidence/ per Constitution V, FR-004, US3, T006 (partial)
+- [x] T017 CRITICAL Узгодити лінії життя, виклики й відповіді в docs/sequence.mmd та docs/sequence-print.puml із src/ua/coworking/Main.java і моделлю. Показати делегування Resident.book() до Booking.add(), виклик SpaceManager.manageLayout() з точки входу та повернення результату Accountant.invoice() у точку входу для виведення per Constitution IV, T006, US1–US3 (contradicts)
+- [x] T018 CRITICAL Доповнити демонстрацію в src/ua/coworking/Main.java перевіркою переходу DRAFT → CANCELLED і відмови Accountant.invoice() після скасування. Зберегти обмеження одного Booking на процес, за потреби використавши окремий запуск демонстрації, та зафіксувати фактичні результати в review-evidence/ per Constitution V, FR-004, US3, T006 (partial)
