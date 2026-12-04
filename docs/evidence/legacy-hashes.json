@@ -1,0 +1,137 @@
+[
+  {
+    "path": "pom.xml",
+    "git_blob_sha256": "895f47587555503d0a1acbba2c177f5dc82b19bc0bcadbdbe74a1e1d0fa06552",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/test/java/ua/coworking/BookingTest.java",
+    "git_blob_sha256": "7b3409525d60062164164ac49adb7d4c6b1dd4aa6bc98fc91291c4b09fc9869a",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/test/java/ua/coworking/MvcTest.java",
+    "git_blob_sha256": "a89c18b1fbd73414b65732d0f9c6bb889c8ef6a1731794282ce7f3980d1f4272",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/resources/public/index.html",
+    "git_blob_sha256": "22e6747d0d90bae7ff4ed5d4da5aa36ed5f78e5b87366e352f312264cb96b36c",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/resources/public/script.js",
+    "git_blob_sha256": "33e59842cebbd60b2b5123859bfa465f2a9ebb0a83a0bf5db9cf9b293f4d3603",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/resources/public/style.css",
+    "git_blob_sha256": "967efe39d8adfd89f06504ef5e5f39b5ab00692b7dab3f813b6b9168c6295f6f",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/Main.java",
+    "git_blob_sha256": "7b6b6e4fc75ef051ce9fb2e275c21948ab1506c5b96073a1a436914c14d3791b",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/controller/CoworkingController.java",
+    "git_blob_sha256": "58a94db8e851b107607199772a07994b6fa2e2635b2f120e413817385c103ce3",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/infrastructure/CoworkingModule.java",
+    "git_blob_sha256": "d744c6792e4e9b3c8b6fe1dadc751855e1bd06bd0623ba5e542fe024c70eed44",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/infrastructure/JavalinWebServer.java",
+    "git_blob_sha256": "06d5d695198fe1d2f0cc1f921c32b85871a39a2ea7eb0d1281f8889c204f222b",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/infrastructure/SqliteTimeIntervalStorage.java",
+    "git_blob_sha256": "093073a61a6720bb788508dc556bb9d52242f36eefcf8feac34b7e1fddd4d0a7",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/infrastructure/WebServer.java",
+    "git_blob_sha256": "ace592d788ed4081f0212310d09c78c2aa69a004883cd90c16c4844b868a39dd",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/AccessControl.java",
+    "git_blob_sha256": "a61b27cb73bae38f594868c2c56cfebfcaf65a181f3d4aba19deee0129551487",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/Accountant.java",
+    "git_blob_sha256": "554b1aa8b7382c124fbdbd806b4a966b0634ca8b248c0783d8ae945b1cab41ff",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/Booking.java",
+    "git_blob_sha256": "1192a2ce5c5c1106944d61dbf14178105502940ed401718fce7caff80768a280",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/BookingState.java",
+    "git_blob_sha256": "fa5045819dd32908b37863001956be1795d2552854bd5b41444f12995a883b13",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/ConsoleAccessControl.java",
+    "git_blob_sha256": "1186b5f407384c9ffd60301fa2d29b90b1c2a09f3d26aacaa32487ab342a77cb",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/CoworkingMember.java",
+    "git_blob_sha256": "5c7a1226fedd265c8ababa6f5362f0af50363bcc673253c31d2ef95e6e80a002",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/OperationResult.java",
+    "git_blob_sha256": "e85e23a87706e55b0e0cc8542904816536bbb9d337aedcc22e400d9b514fc23d",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/Resident.java",
+    "git_blob_sha256": "25bf109340645b3983a17962a699362303ad307e497d51f9d23a695d394a0890",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/ResultKind.java",
+    "git_blob_sha256": "c2deae2d76b0f3d67555f0fb1b5186576a88697b0eb40c382cce39c760f493ae",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/SpaceManager.java",
+    "git_blob_sha256": "7c573ce1a3b3cb4ff78e935797f1de1015b3acb7c5f091b3665b98d6555fd135",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/TariffPlan.java",
+    "git_blob_sha256": "c59eadbd5643144552bc3046b0a7e733aea25be872e0ac534799e7483108d375",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/TimeInterval.java",
+    "git_blob_sha256": "5bce835a4999d7b70338f84775ee9d8988228c30e8dbcd24988aaaff23210040",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/model/TimeIntervalStorage.java",
+    "git_blob_sha256": "344629c44b78bda47e2e3471c5129401c591f6d67a0fc4191b6fc706a0647a98",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/view/CoworkingWebView.java",
+    "git_blob_sha256": "c3760ecd0e0f383f15a760d91e1ef8acc4f4d47c7b118a3cf3fe0f9ae431a9c2",
+    "git_content_identical": true
+  },
+  {
+    "path": "src/main/java/ua/coworking/view/WebResponse.java",
+    "git_blob_sha256": "72acd8f6736499832b717a218aa41c09fe9400f810b5655006cf720458456dea",
+    "git_content_identical": true
+  }
+]
