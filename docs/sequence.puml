@@ -1,0 +1,34 @@
+@startuml
+box view
+participant "index.html / script.js" as P
+participant CoworkingWebView as V
+end box
+box infrastructure
+participant "Flask routes" as W
+participant SqliteTimeIntervalStorage as S
+database SQLite as DB
+end box
+box controller
+participant CoworkingController as C
+end box
+box model
+participant Booking as B
+end box
+P -> W: POST JSON
+W -> C: create(TimeInterval)
+C -> B: create(interval)
+B -> S: find_all()
+S -> DB: SELECT ORDER BY start,id
+alt invalid or conflict
+B --> C: INVALID or FORBIDDEN
+else valid
+B -> S: save(interval)
+S -> DB: INSERT
+B -> S: find_all()
+B --> C: SUCCESS
+end
+C -> V: result(created=True)
+V --> C: WebResponse
+C --> W: WebResponse
+W --> P: HTTP 201/400/409 JSON
+@enduml

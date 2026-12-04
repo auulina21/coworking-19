@@ -1,0 +1,98 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+package model {
+class TimeInterval {
+}
+class ResultKind {
+}
+class OperationResult {
+}
+class BookingState {
+}
+class AccessControl {
+  +grant(booking_id)
+}
+class TariffPlan {
+  +tariff()
+}
+class CoworkingMember {
+  +role()
+}
+class Resident {
+  +role()
+  +tariff()
+  +book(booking, value_or_space, start, end)
+  +change_tariff(next_tariff)
+}
+class SpaceManager {
+  +role()
+  +tariff()
+  +manage_layout(layout)
+}
+class Accountant {
+  +role()
+  +tariff()
+  +invoice(booking)
+}
+class ConsoleAccessControl {
+  +grant(booking_id)
+}
+class TimeIntervalStorage {
+  +find_all()
+  +save(value)
+  +update(value)
+  +delete(interval_id)
+}
+class Booking {
+  +read()
+  +create(value)
+  +update(interval_id, value)
+  +delete(interval_id)
+  +add(value)
+  +confirm(access)
+  +cancel()
+  +hours()
+}
+}
+package controller {
+class CoworkingController {
+  +read()
+  +create(value)
+  +update(interval_id, value)
+  +delete(interval_id)
+}
+}
+package view {
+class WebResponse {
+}
+class CoworkingWebView {
+  +read(items)
+  +result(result, created)
+  +invalid()
+  +error()
+}
+}
+package infrastructure {
+class SqliteTimeIntervalStorage {
+  +find_all()
+  +save(value)
+  +update(value)
+  +delete(interval_id)
+}
+}
+CoworkingMember <|-- Resident
+CoworkingMember <|-- SpaceManager
+CoworkingMember <|-- Accountant
+Booking *-- TimeInterval
+Booking --> TimeIntervalStorage
+SqliteTimeIntervalStorage ..|> TimeIntervalStorage
+CoworkingController --> Booking
+CoworkingController --> CoworkingWebView
+CoworkingWebView --> WebResponse
+Booking --> OperationResult
+Booking --> BookingState
+Accountant --> Booking
+Resident --> Booking
+ConsoleAccessControl ..|> AccessControl
+@enduml

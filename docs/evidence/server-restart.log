@@ -1,0 +1,9 @@
+ * Serving Flask app 'app.app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8080
+Press CTRL+C to quit
+127.0.0.1 - - [04/Dec/2026 02:37:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 02:37:04] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [04/Dec/2026 02:37:04] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [04/Dec/2026 02:37:04] "GET /api/coworking HTTP/1.1" 200 -

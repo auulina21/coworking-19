@@ -3,7 +3,7 @@ box view
 participant P as index.html + script.js
 end
 box infrastructure
-participant W as JavalinWebServer
+participant W as Flask routes (app.py)
 end
 box controller
 participant C as CoworkingController
@@ -21,7 +21,7 @@ end
 P->>W: POST /api/coworking (JSON)
 W->>C: create(values)
 C->>B: create(new TimeInterval(...))
-B->>S: findAll()
+B->>S: find_all()
 S->>DB: SELECT
 DB-->>B: збережені інтервали
 alt порушено правила
@@ -29,7 +29,7 @@ alt порушено правила
 else коректно
  B->>S: save(interval)
  S->>DB: INSERT
- B->>S: findAll() оновити колекцію
+ B->>S: find_all() оновити колекцію
  B-->>C: OperationResult SUCCESS
 end
 C->>V: result(result,true)
@@ -39,7 +39,7 @@ W-->>P: JSON і HTTP 201/400/409
 P->>W: GET /api/coworking
 W->>C: read()
 C->>B: read()
-B->>S: findAll()
+B->>S: find_all()
 S->>DB: SELECT
 DB-->>B: дані
 B-->>C: список
